@@ -1,0 +1,9 @@
+node_modules/
+dist/
+reference-media/
+.env
+.env.*
+!.env.example
+.openai/local*
+*.tar.gz
+.DS_Store
